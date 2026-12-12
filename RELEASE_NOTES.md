@@ -1,7 +1,7 @@
 # FIREPUSH V1.0.3 LOCAL BYOK PILOT · UNSIGNED
 
-> **状态：私有暂存草稿。未公开发布。**  
-> 公开发布必须等待管理员刘三刀明确授权。
+> **状态：公开试点发行（Pre-release）。**  
+> 本版本保持 PILOT · UNSIGNED 身份，不是正式稳定版或正式签名版。
 
 **产品：** FIREPUSH AI 短剧创作工作台  
 **版本：** V1.0.3  
@@ -92,16 +92,16 @@ Get-FileHash .\FIREPUSH_V1.0.3_PILOT_UNSIGNED_INSTALLER.exe -Algorithm SHA256
 
 ## 零费用声明
 
-本发行通道使用 GitHub 私有仓库和 GitHub Release 暂存，不购买服务器、域名、代码签名证书、商业授权或付费托管服务。软件不代付生成费用；用户自行承担其 Provider 账户产生的费用。
+本发行通道使用 GitHub 公共发行仓库和 GitHub Release 免费分发，不购买服务器、域名、代码签名证书、商业授权或付费托管服务。软件不代付生成费用；用户自行承担其 Provider 账户产生的费用。
 
-## 发布授权
+## 发布状态
 
-当前为私有暂存：
+当前为公开发行：
 
-- `draft=true`
+- `draft=false`
 - `prerelease=true`
-- `published=false`
-- `publication_authorized=false`
+- `published=true`
+- `publication_authorized=true`
 - `source_repo_public=false`
 
-公开发布、仓库可见性变更和 Release 上线均需管理员刘三刀最终授权。
+发行仓库为 Public，研发源码仓库 `FIREPUSH-DEV` 保持 Private。本版本为未签名、未获得代码签名证书的试点发行。
