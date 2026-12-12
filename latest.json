@@ -1,0 +1,16 @@
+{
+  "repository_private": true,
+  "generated_at": "2026-12-12T19:36:18+08:00",
+  "version": "1.0.3",
+  "installer_filename": "FIREPUSH_V1.0.3_PILOT_UNSIGNED_INSTALLER.exe",
+  "draft": true,
+  "channel": "pilot",
+  "installer_sha256": "EC7A98AA6ABE7C26100501985D7F3A57AAF59E208E8647B42666FB017FB1B7D8",
+  "published": false,
+  "schema": "firepush.release.latest.v1",
+  "publication_authorized": false,
+  "prerelease": true,
+  "product": "FIREPUSH",
+  "release_tag": "v1.0.3-pilot-unsigned",
+  "release_url": "https://github.com/huotui2026/FIREPUSH-RELEASE/releases/tag/v1.0.3-pilot-unsigned"
+}
